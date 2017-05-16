@@ -6,10 +6,12 @@ Observa cómo es un ángulo central y un ángulo inscrito en una circunferencia.
 ## Circuito electromagnético oscilatorio
 
 ### Descripción
+Observa el funcionamiento de un circuito electromagnético oscilatorio formado por un condensador y una bobina. Descubre la relación entre el campo eléctrico del condensador y el campo magnético de la bobina. 
 
 ## Circuitos AC sencillos
 
 ### Descripción
+Recrea circuitos sencillos con una fuente de tensión alterna y una resistencia, un condensador, o una bobina. Observa los datos obtenidos por el voltímetro y el amperímetro, así como la gráfica, para comprender el funcionamiento de cada elemento del circuito.
 
 ## Circunferencia de Tales
 
