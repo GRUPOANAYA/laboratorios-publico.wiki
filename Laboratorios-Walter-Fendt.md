@@ -31,7 +31,7 @@ Un vector puede ser el resultado de la suma de varios vectores. Observa cómo se
 ## Ejemplo del efecto Doppler
 
 ### Descripción
-¿Por qué parece que la sirena de una ambulancia hace un sonido diferente cuando se acerca a nosotros y cuando se aleja? Observa esta simulación para comprender el efecto Doppler.
+¿Por qué parece que la sirena de una ambulancia emite un sonido diferente cuando se acerca a nosotros y cuando se aleja? Observa esta simulación para comprender el efecto Doppler.
 
 ## Fuerza de empuje en líquidos
 
