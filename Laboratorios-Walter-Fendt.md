@@ -1,6 +1,7 @@
 ## Ángulos en la circunferencia
 
 ### Descripción
+Observa cómo es un ángulo central y un ángulo inscrito en una circunferencia. Comprueba que todos los ángulos inscritos que abarcan el mismo arco son iguales. Modifica la medida de los ángulos y descubre la relación que existe entre ellos.
 
 ## Circuito electromagnético oscilatorio
 
