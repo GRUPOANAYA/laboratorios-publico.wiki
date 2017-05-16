@@ -16,18 +16,22 @@ Recrea circuitos sencillos con una fuente de tensión alterna y una resistencia,
 ## Circunferencia de Tales
 
 ### Descripción
+El segundo teorema de Tales está enfocado a los triángulos rectángulos , las circunferencias y los ángulos inscritos. Comprueba que se cumple arrastrando el vértice del ángulo.
 
 ## Componentes de un vector
 
 ### Descripción
+Asigna valor a las tres componentes de un vector y observa el resultado en un entorno 3D. Modifica el punto de vista para obtener las diferentes proyecciones del vector.
 
 ## Composición de fuerzas (Suma de vectores)
 
 ### Descripción
+Un vector puede ser el resultado de la suma de varios vectores. Observa cómo se suman varios vectores y se obtiene la resultante.
 
 ## Ejemplo del efecto Doppler
 
 ### Descripción
+¿Por qué parece que la sirena de una ambulancia hace un sonido diferente cuando se acerca a nosotros y cuando se aleja? Observa esta simulación para comprender el efecto Doppler.
 
 ## Fuerza de empuje en líquidos
 
