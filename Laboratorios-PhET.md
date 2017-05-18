@@ -23,12 +23,12 @@ Observa cómo cambia el color de tu disolución al mezclar diferentes sustancias
 ### Descripción:
 Crea formas con bloques de colores y observa la relación entre el perímetro y el área. Ponte a prueba en la pantalla del juego construyendo formas o calculando el área de diferentes figuras.
 
-## Constructor de átomos
+## Construye un átomo
 ![](https://cloud.githubusercontent.com/assets/28398025/25895279/8521b9fc-357f-11e7-8906-88674d6bc26a.png)
 ### Descripción:
 Construye átomos colocando sus protones, neutrones y electrones, y observa cómo cambian el elemento químico, la carga y la masa. ¡Utiliza el juego para probar tus conocimientos!
 
-## Constructor de moléculas
+## Construye una molécula
 ![](https://cloud.githubusercontent.com/assets/28398025/25896770/cd9f96bc-3585-11e7-9a35-1e9a63837834.png)
 ### Descripción:
 Construye diferentes moléculas, partiendo de átomos de varios elementos químicos. ¡Reúne tus moléculas y observa su geometría en 3D!
@@ -43,7 +43,7 @@ Experimenta en el laboratorio para diferencial los ácidos fuertes de los ácido
 ### Descripción:
 ¿Cómo dedujo Rutherford la estructura del átomo sin ser capaz de verlo? Simula el famoso experimento en el que se determinó que el átomo debía tener un pequeño núcleo con carga positiva y casi la totalidad de la masa.
 
-## Energía en la pista de patinaje
+## Energía de la pista de patinaje
 ![](https://cloud.githubusercontent.com/assets/28398025/25741464/3f42b7d0-318b-11e7-8e8e-887a0dc09b74.png)
 ### Descripción:
 Sitúa el patinador sobre la pista y observa cómo se cumple el principio de la conservación de la energía. Diseña diferentes pistas y comprueba cómo varían la energía cinética, la energía potencial y el rozamiento. 
