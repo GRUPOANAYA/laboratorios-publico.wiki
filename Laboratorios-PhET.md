@@ -3,7 +3,16 @@
 ### Descripción:
 ¿Cómo saber si una ecuación química está ajustada? ¿Qué puedes cambiar para ajustar una ecuación? Ten en cuenta la ley de la conservación de la masa. ¡Juega para poner a prueba tus conocimientos!
 
-[link](\\grc\GRC DocumentRoot\labsv\ajuste_de_ecuaciones_quimicas\balancing-chemical-equations_es_ES.html)
+[link](file://grc/GRC%20DocumentRoot/labsv/ajuste_de_ecuaciones_quimicas/balancing-chemical-equations_es_ES.html)
+
+
+
+
+
+
+
+
+
 
 ## Bajo presión
 ![](https://cloud.githubusercontent.com/assets/28398025/25741384/d93574dc-318a-11e7-9877-e283968fcf61.png)
