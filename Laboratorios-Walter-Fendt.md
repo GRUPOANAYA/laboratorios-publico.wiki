@@ -36,10 +36,12 @@ Un vector puede ser el resultado de la suma de varios vectores. Observa cómo se
 ## Fuerza de empuje en líquidos
 
 ### Descripción
+Experimenta con la fuerza que ejerce un líquido sobre un cuerpo que se sumerge en él. Modifica las características del líquido y del cuerpo sumergido para observar cómo varía su comportamiento.
 
 ## Fuerza de Lorentz sobre una espira rectangular
 
 ### Descripción
+En este experimento puedes observar la fuerza que ejerce el campo magnético de un imán de herradura sobre un conductor de corriente. Modifica el sentido de la corriente y la orientación del imán para ver cómo varía la fuerza.
 
 ## Fuerzas en equilibrio
 
