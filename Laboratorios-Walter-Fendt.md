@@ -61,32 +61,37 @@ Identifica las partes que componen un generador de corriente elemental. Puedes a
 ## Ley de la desintegración radiactiva
 
 ### Descripción
-La siguiente simulación predice la velocidad de desintegración de una sustancia radiactiva en función del tiempo, reflejando el resultado en un diagrama.
+La siguiente simulación predice la velocidad de desintegración de una sustancia radiactiva cuyo tiempo de vida media es 20 segundos. El resultado se puede representar en un diagrama.
 
 ## Motor eléctrico
 
 ### Descripción
-
+Observa el funcionamiento de un motor elemental de corriente continua, en el que un conductor por el que circula una corriente eléctrica se sitúa dentro de un campo magnético.
 
 ## Movimiento armónico simple: el péndulo
 
 ### Descripción
+En este laboratorio puedes estudiar las diferentes magnitudes físicas del movimiento de un péndulo: elongación, velocidad, aceleración tangencial, fuerza y energía. Puedes modificar la masa y longitud del péndulo, así como la gravedad.
 
 ## Movimiento de proyectiles
 
 ### Descripción
+Diseña el lanzamiento de un proyectil asignando un valor a la altura inicial, velocidad inicial y masa del proyectil. Observa su trayectoria y algunas dimensiones físicas, como la velocidad, aceleración, fuerza o energía.
 
 ## Movimiento rectilíneo uniforme
 
 ### Descripción
+Observa un coche que se desplaza con velocidad constante. Puedes colocar puntos de control en su trayectoria y modificar su posición y velocidad iniciales. ¿Qué propiedades físicas se mantienen fijas? 
 
 ## Movimiento rectilíneo uniformemente acelerado
 
 ### Descripción
+Observa un coche que se desplaza con aceleración constante. Puedes colocar puntos de control en su trayectoria y modificar su posición, velocidad y aceleración iniciales. ¿Qué propiedades físicas se mantienen fijas? 
 
 ## Muelle oscilante
 
 ### Descripción
+Observa cómo varían la elongación, velocidad, aceleración, fuerza y energía durante la oscilación de un muelle. Puedes modificar las propiedades físicas del muelle y observar algunas dimensiones físicas, como la elongación, velocidad, aceleración, fuerza o energía.
 
 ## Onda electromagnética
 
