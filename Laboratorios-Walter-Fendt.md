@@ -96,26 +96,32 @@ Observa cómo varían la elongación, velocidad, aceleración, fuerza y energía
 ## Onda electromagnética
 
 ### Descripción
+Observa la animación, en la que se muestra una onda electromagnética que se desplaza longitudinalmente. Observa los vectores del campo eléctrico y los vectores del campo magnético.
 
 ## Ondas estacionarias longitudinales
 
 ### Descripción
+Observa el movimiento armónico de las moléculas de aire contenidas en un tubo, en función de si sus extremos están abiertos o cerrados. Modifica la longitud del tubo para ver cómo varían la longitud de onda y la frecuencia del movimiento.
 
 ## Pendiente de una secante / recta tangente
 
 ### Descripción
+¿Qué es la derivada de una función? La siguiente gráfica representa la función y=x², en la que se tiene un punto fijo y uno variable. Observa las rectas tangentes en ambos puntos, así como el valor de sus pendientes.
 
 ## Péndulos acoplados
 
 ### Descripción
+Experimenta con el movimiento de dos péndulos acoplados por un muelle. Observa los gráficos en los que se representa su elongación. Modifica las posiciones iniciales para obtener diferentes tipos de oscilaciones.
 
 ## Plano inclinado
 
 ### Descripción
+Observa las fuerzas que intervienen al arrastrar un cuerpo sobre un plano inclinado. Modifica el peso del cuerpo, el ángulo del plano y la fuerza de rozamiento para ver cómo varía la fuerza necesaria para desplazar el objeto.
 
 ## Primera y segunda derivada de una función
 
 ### Descripción
+¿Qué valor tienen la primera y segunda derivada de una función? Escribe una función y observa la representación de la función y de sus derivadas.
 
 ## Rectas y circunferencias notables de un triángulo
 
