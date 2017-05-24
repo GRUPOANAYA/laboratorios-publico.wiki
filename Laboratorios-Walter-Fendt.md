@@ -46,22 +46,27 @@ En este experimento puedes observar la fuerza que ejerce el campo magnético de 
 ## Fuerzas en equilibrio
 
 ### Descripción
+Este experimento utiliza un sistema en equilibrio formado por tres cuerdas unidas entre sí, tres pesas y dos poleas. Modifica los pesos y observa el nuevo sistema en equilibrio y su paralelogramo de fuerzas.
 
 ## Generador de corriente
 
 ### Descripción
+Identifica las partes que componen un generador de corriente elemental. Puedes activar el conmutador y cambiar la velocidad y sentido de giro de la espira para modificar la corriente inducida. 
 
 ## Interferencia de dos ondas circulares o esféricas
 
 ### Descripción
+¿Qué ocurre cuando dos ondas coinciden en un punto? Experimenta con dos ondas circulares que oscilan en la misma fase, modificando la distancia entre las dos fuentes y su longitud de onda.
 
 ## Ley de la desintegración radiactiva
 
 ### Descripción
+La siguiente simulación predice la velocidad de desintegración de una sustancia radiactiva en función del tiempo, reflejando el resultado en un diagrama.
 
 ## Motor eléctrico
 
 ### Descripción
+
 
 ## Movimiento armónico simple: el péndulo
 
