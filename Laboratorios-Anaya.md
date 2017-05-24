@@ -18,3 +18,5 @@
 Observa los vectores de posición, velocidad y aceleración de un movimiento circular uniforme. Comprueba que la representación de su proyección sobre el eje horizontal es un movimiento armónico.
 ### Link:
 [MAS como proyección del MCU - Gay Lussac](http://grc.anaya.es/labsv/movimiento_circular_uniforme/)
+
+## Simulador de circuitos
