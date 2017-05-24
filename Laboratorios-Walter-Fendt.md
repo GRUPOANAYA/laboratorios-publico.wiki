@@ -126,33 +126,39 @@ Observa las fuerzas que intervienen al arrastrar un cuerpo sobre un plano inclin
 ## Rectas y circunferencias notables de un triángulo
 
 ### Descripción
+Todos los triángulos tienen rectas y circunferencias importantes. Modifica el triángulo y observa las relaciones que hay entre ellas.
 
 ## Reflexión y refracción de ondas
 
 ### Descripción
+Observa la simulación en la que se explica paso a paso el comportamiento de una onda que se propaga entre dos medios. Puedes modificar el ángulo de incidencia y los índices de refracción de ambos medios.
 
 ## Resolución de una fuerza en sus componentes
 
 ### Descripción
+Observa el proceso de descomposición de una fuerza en dos componentes con direcciones predeterminadas. Puedes cambiar el valor de la fuerza, así como las direcciones de las componentes.
 
 ## Sistema de poleas
 
 ### Descripción
+Comprueba la fuerza necesaria para elevar un objeto sostenido por un sistema de varias poleas. Puedes modificar el número de poleas del sistema y el peso del objeto.
 
 ## Sólidos platónicos
 
 ### Descripción
+Observa los cinco sólidos platónicos que existen, así como su número de caras, aristas y vértices. Descubre las tres esferas especiales que tienen todos ellos.
 
 ## Teorema de Pitágoras
 
 ### Descripción
+Observa la representación gráfica del teorema de Pitágoras sobre triángulos rectángulos. Arrastra el vértice del triángulo para ver las diferentes configuraciones.
 
 ## Teorema de Tales
 
 ### Descripción
+Observa la representación gráfica del teorema de Tales, según el cual, si en un triángulo se traza una línea paralela a cualquiera de sus lados, se obtiene un triángulo que es semejante al triángulo dado.
 
 ## Volumen de la Esfera (Principio de Cavalieri)
 
 ### Descripción
-
-
+Observa la aplicación del principio de Cavalieri para el cálculo del volumen de media esfera. Para ello, ese utiliza un cuerpo con la misma altura e igual área en sus secciones planas realizadas a una misma altura.
