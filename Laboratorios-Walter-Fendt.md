@@ -1,10 +1,10 @@
 ## Ángulos en la circunferencia
-![angulos_en_la_circunferencia](https://cloud.githubusercontent.com/assets/28398025/26449264/8f0e12ac-4151-11e7-93a7-4e850e8fed34.png)
+![angulos_en_la_circunferencia](https://cloud.githubusercontent.com/assets/28398025/26449529/f510a9ce-4152-11e7-9fa8-3e8a6db731e0.png)
 ### Descripción
 Observa cómo es un ángulo central y un ángulo inscrito en una circunferencia. Comprueba que todos los ángulos inscritos que abarcan el mismo arco son iguales. Modifica la medida de los ángulos y descubre la relación que existe entre ellos.
 
 ## Circuito electromagnético oscilatorio
-![circuito_magnetico_oscilatorio](https://cloud.githubusercontent.com/assets/28398025/26449420/5d83b42a-4152-11e7-98e8-201cc699554f.png)
+![circuito_magnetico_oscilatorio](https://cloud.githubusercontent.com/assets/28398025/26449492/bc4c0a98-4152-11e7-9c7a-8634721b965b.png)
 ### Descripción
 Observa el funcionamiento de un circuito electromagnético oscilatorio formado por un condensador y una bobina. Descubre la relación entre el campo eléctrico del condensador y el campo magnético de la bobina. 
 
