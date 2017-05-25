@@ -38,7 +38,7 @@ Crea formas con bloques de colores y observa la relación entre el perímetro y 
 ### Descripción:
 Construye átomos colocando sus protones, neutrones y electrones, y observa cómo cambian el elemento químico, la carga y la masa. ¡Utiliza el juego para probar tus conocimientos!
 ### Link:
-[Construye un átomo](http://grc.anaya.es/labsv/construye_un_atomo/__Construye un átomo_ 1.2.5_.html)
+[Construye un átomo](http://grc.anaya.es/labsv/construye_un_atomo/build-an-atom_es_ES.html)
 
 ## Construye una molécula
 ![](https://cloud.githubusercontent.com/assets/28398025/25896770/cd9f96bc-3585-11e7-9a35-1e9a63837834.png)
@@ -66,7 +66,7 @@ Experimenta en el laboratorio para diferencial los ácidos fuertes de los ácido
 ### Descripción:
 Sitúa el patinador sobre la pista y observa cómo se cumple el principio de la conservación de la energía. Diseña diferentes pistas y comprueba cómo varían la energía cinética, la energía potencial y el rozamiento. 
 ### Link:
-[Energía de la pista de patinaje](http://grc.anaya.es/labsv/energia_pista_patinaje/__Energía de la pista de patinaje_ 1.1.5_.html)
+[Energía de la pista de patinaje](http://grc.anaya.es/labsv/energia_pista_patinaje/energy-skate-park-basics_es_ES.html)
 
 ## Escala de pH
 ![](https://cloud.githubusercontent.com/assets/28398025/25897506/73f627ae-3588-11e7-9121-282e67230ebb.png)
@@ -80,7 +80,7 @@ Mide el pH de diferentes sustancias para determinar si son ácidas, básicas o n
 ### Descripción:
 Cambia la temperatura y presión del recipiente hasta conseguir que las sustancias cambien de estado. Observa cómo se comportan los átomos y moléculas en estado sólido, líquido y gaseoso.
 ### Link:
-[Estados de la materia](http://grc.anaya.es/labsv/estados_de_la_materia/_Estados de la materia_ Fundamentos_.html)
+[Estados de la materia](http://grc.anaya.es/labsv/estados_de_la_materia/states-of-matter_es_ES.html)
 
 ## Forma de la molécula
 ![](https://cloud.githubusercontent.com/assets/28398025/25919579/6ec5b7d0-35cf-11e7-80bd-10501a1b2171.png)
@@ -101,7 +101,7 @@ Observa la fuerza gravitatoria que dos objetos ejercen entre sí. Modifica su ma
 ### Descripción:
 Observa las fuerzas que actúan al tirar de un carro o empujar un objeto, así como los movimientos que se generan. Cambia el coeficiente de rozamiento y observa sus efectos.
 ### Link:
-[Fuerzas y movimiento](http://grc.anaya.es/labsv/fuerzas_y_movimiento/__Fuerzas y movimiento_ Fundamentos_ 2.1.4_.html)
+[Fuerzas y movimiento](http://grc.anaya.es/labsv/fuerzas_y_movimiento/forces-and-motion-basics_es_ES.html)
 
 ## Generador de funciones
 ![](https://cloud.githubusercontent.com/assets/28398025/25920102/1499d014-35d1-11e7-88ac-21bce36c5d4d.png)
@@ -122,14 +122,14 @@ Experimenta con transformaciones geométricas sencillas para comprender el conce
 ### Descripción:
 Mueve el Sol, la Tierra, la Luna y la estación espacial para ver cómo varían las fuerzas gravitatorias y sus trayectorias orbitales. Visualiza los tamaños y las distancias entre los diferentes cuerpos celeste. Puedes desactivar la gravedad para ver lo que pasaría sin ella.
 ### Link:
-[Gravedad y órbitas](http://grc.anaya.es/labsv/gravedad_y_orbitas/_Gravedad y órbitas_.html)
+[Gravedad y órbitas](http://grc.anaya.es/labsv/gravedad_y_orbitas/gravity-and-orbits_es_ES.html)
 
 ## Interacciones atómicas
 ![](https://cloud.githubusercontent.com/assets/28398025/25920979/003ea51a-35d4-11e7-8f14-97e5491f1a94.png)
 ### Descripción:
 Experimenta con las interacciones entre dos átomos iguales o diferentes. Observa las fuerzas que actúan sobre ellos. Puedes personalizar el tamaño de los átomos y la fuerza de interacción.
 ### Link:
-[Interacciones atómicas](http://grc.anaya.es/labsv/interacciones_atomicas/__Interacciones atómicas_ 1.0.3_.html)
+[Interacciones atómicas](http://grc.anaya.es/labsv/interacciones_atomicas/atomic-interactions_es_ES.html)
 
 ## Isótopos y masa atómica
 ![](https://cloud.githubusercontent.com/assets/28398025/25920796/60664b42-35d3-11e7-8caf-71c094820c7c.png)
