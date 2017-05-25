@@ -118,10 +118,10 @@ Experimenta con el movimiento de dos péndulos acoplados por un muelle. Observa 
 ### Descripción
 Observa las fuerzas que intervienen al arrastrar un cuerpo sobre un plano inclinado. Modifica el peso del cuerpo, el ángulo del plano y la fuerza de rozamiento para ver cómo varía la fuerza necesaria para desplazar el objeto.
 
-## Primera y segunda derivada de una función
+## Derivadas primera y segunda de una función
 
 ### Descripción
-¿Qué valor tienen la primera y segunda derivada de una función? Escribe una función y observa la representación de la función y de sus derivadas.
+¿Qué valor tienen las derivadas primera y segunda? Escribe una función y observa la representación de la función y de sus derivadas.
 
 ## Rectas y circunferencias notables de un triángulo
 
