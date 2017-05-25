@@ -28,6 +28,11 @@ Asigna valor a las tres componentes de un vector y observa el resultado en un en
 ### Descripción
 Un vector puede ser el resultado de la suma de varios vectores. Observa cómo se suman varios vectores y se obtiene la resultante.
 
+## Derivadas primera y segunda de una función
+
+### Descripción
+¿Qué valor tienen las derivadas primera y segunda? Escribe una función y observa la representación de la función y de sus derivadas.
+
 ## Ejemplo del efecto Doppler
 
 ### Descripción
@@ -117,11 +122,6 @@ Experimenta con el movimiento de dos péndulos acoplados por un muelle. Observa 
 
 ### Descripción
 Observa las fuerzas que intervienen al arrastrar un cuerpo sobre un plano inclinado. Modifica el peso del cuerpo, el ángulo del plano y la fuerza de rozamiento para ver cómo varía la fuerza necesaria para desplazar el objeto.
-
-## Derivadas primera y segunda de una función
-
-### Descripción
-¿Qué valor tienen las derivadas primera y segunda? Escribe una función y observa la representación de la función y de sus derivadas.
 
 ## Rectas y circunferencias notables de un triángulo
 
