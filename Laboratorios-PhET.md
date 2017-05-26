@@ -136,7 +136,7 @@ Experimenta con las interacciones entre dos átomos iguales o diferentes. Observ
 ### Descripción:
 ¿Todos los átomos de un elemento son iguales? ¿Cómo puedes diferenciar un isótopo de otro? Utiliza el simulador para recrear diferentes isótopos de un elemento y relacionar la abundancia de cada uno de ellos con su masa atómica promedio.
 ### Link:
-[Isótopos y masa atómica](http://grc.anaya.es/labsv/isotopos_y_masa_atomica/__Isótopos y masa atómica_ 1.0.8_.html)
+[Isótopos y masa atómica](http://grc.anaya.es/labsv/isotopos_y_masa_atomica/isotopes-and-atomic-mass_es_ES.html)
 
 ## La fuerza de rozamiento
 ![](https://cloud.githubusercontent.com/assets/28398025/25739573/c06e6f74-3182-11e7-9a48-40f298c85c6f.png)
