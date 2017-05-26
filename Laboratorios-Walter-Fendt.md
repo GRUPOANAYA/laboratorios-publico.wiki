@@ -2,12 +2,15 @@
 ![angulos_en_la_circunferencia](https://cloud.githubusercontent.com/assets/28398025/26449529/f510a9ce-4152-11e7-9fa8-3e8a6db731e0.png)
 ### Descripción
 Observa cómo es un ángulo central y un ángulo inscrito en una circunferencia. Comprueba que todos los ángulos inscritos que abarcan el mismo arco son iguales. Modifica la medida de los ángulos y descubre la relación que existe entre ellos.
+### Link:
+[Ángulos en la circunferencia](https://grupoanaya.github.io/lab-wf-circulos-circunferencia/)
 
 ## Circuito electromagnético oscilatorio
 ![circuito_magnetico_oscilatorio](https://cloud.githubusercontent.com/assets/28398025/26449492/bc4c0a98-4152-11e7-9c7a-8634721b965b.png)
 ### Descripción
 Observa el funcionamiento de un circuito electromagnético oscilatorio formado por un condensador y una bobina. Descubre la relación entre el campo eléctrico del condensador y el campo magnético de la bobina. 
-
+### Link:
+[Circuito electromagnético oscilatorio](https://grupoanaya.github.io/lab-wf-circuito-electromagnetico-oscilatorio/)
 ## Circuitos AC sencillos
 
 ### Descripción
