@@ -83,7 +83,7 @@ Identifica las partes que componen un generador de corriente elemental. Puedes a
 [Generador de corriente](https://grupoanaya.github.io/lab-wf-generador-corriente/)
 
 ## Interferencia de dos ondas circulares o esféricas
-
+![interferencia_ondas](https://cloud.githubusercontent.com/assets/28398025/26489790/154722d4-4209-11e7-99fb-ebc5902fed05.png)
 ### Descripción
 ¿Qué ocurre cuando dos ondas coinciden en un punto? Experimenta con dos ondas circulares que oscilan en la misma fase, modificando la distancia entre las dos fuentes y su longitud de onda.
 ### Link:
