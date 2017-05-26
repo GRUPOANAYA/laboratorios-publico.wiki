@@ -59,7 +59,7 @@ Experimenta en el laboratorio para diferencial los ácidos fuertes de los ácido
 ### Descripción:
 ¿Cómo dedujo Rutherford la estructura del átomo sin ser capaz de verlo? Simula el famoso experimento en el que se determinó que el átomo debía tener un pequeño núcleo con carga positiva y casi la totalidad de la masa.
 ### Link:
-[Dispersión de Rutherford](http://grc.anaya.es/labsv/dispersion_de_rutherford\rutherford-scattering_es_ES.html)
+[Dispersión de Rutherford](http://grc.anaya.es/labsv/dispersion_de_rutherford/rutherford-scattering_es_ES.html)
 
 ## Energía de la pista de patinaje
 ![](https://cloud.githubusercontent.com/assets/28398025/25741464/3f42b7d0-318b-11e7-8e8e-887a0dc09b74.png)
