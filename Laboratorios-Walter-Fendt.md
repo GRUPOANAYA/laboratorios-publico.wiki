@@ -11,157 +11,219 @@ Observa cómo es un ángulo central y un ángulo inscrito en una circunferencia.
 Observa el funcionamiento de un circuito electromagnético oscilatorio formado por un condensador y una bobina. Descubre la relación entre el campo eléctrico del condensador y el campo magnético de la bobina. 
 ### Link:
 [Circuito electromagnético oscilatorio](https://grupoanaya.github.io/lab-wf-circuito-electromagnetico-oscilatorio/)
+
 ## Circuitos AC sencillos
 
 ### Descripción
 Recrea circuitos sencillos con una fuente de tensión alterna y una resistencia, un condensador, o una bobina. Observa los datos obtenidos por el voltímetro y el amperímetro, así como la gráfica, para comprender el funcionamiento de cada elemento del circuito.
+### Link:
+[Circuitos AC sencillos](https://grupoanaya.github.io/lab-wf-circuitos-ac/)
 
 ## Circunferencia de Tales
 
 ### Descripción
 El segundo teorema de Tales está enfocado a los triángulos rectángulos , las circunferencias y los ángulos inscritos. Comprueba que se cumple arrastrando el vértice del ángulo.
+### Link:
+[Circunferencia de Tales](https://grupoanaya.github.io/lab-wf-circunferencia-tales/)
 
 ## Componentes de un vector
 
 ### Descripción
 Asigna valor a las tres componentes de un vector y observa el resultado en un entorno 3D. Modifica el punto de vista para obtener las diferentes proyecciones del vector.
+### Link:
+[Componentes de un vector](https://grupoanaya.github.io/lab-wf-componentes-vector/)
 
 ## Composición de fuerzas (Suma de vectores)
 ![composicion_de_fuerzas](https://cloud.githubusercontent.com/assets/28398025/26487502/1275d8b0-4200-11e7-90f5-53ef09108c18.png)
 ### Descripción
 Un vector puede ser el resultado de la suma de varios vectores. Observa cómo se suman varios vectores y se obtiene la resultante.
+### Link:
+[Composición de fuerzas](https://grupoanaya.github.io/lab-wf-composicion-fuerzas/)
 
 ## Derivadas primera y segunda de una función
 ![derivadas_primera_y_segunda](https://cloud.githubusercontent.com/assets/28398025/26487878/8bd055ae-4201-11e7-9c31-e75d850f1380.png)
 ### Descripción
 ¿Qué valor tienen las derivadas primera y segunda? Escribe una función y observa la representación de la función y de sus derivadas.
+### Link:
+[Derivadas primera y segunda de una función](https://grupoanaya.github.io/lab-wf-derivadas/)
 
 ## Ejemplo del efecto Doppler
 
 ### Descripción
 ¿Por qué parece que la sirena de una ambulancia emite un sonido diferente cuando se acerca a nosotros y cuando se aleja? Observa esta simulación para comprender el efecto Doppler.
+### Link:
+[Ejemplo del efecto Doppler](https://grupoanaya.github.io/lab-wf-doppler/)
 
 ## Fuerza de empuje en líquidos
 ![fuezda_de_empuje_en_liquidos](https://cloud.githubusercontent.com/assets/28398025/26488113/70334698-4202-11e7-9ecf-fc671ed8dda1.png)
 ### Descripción
 Experimenta con la fuerza que ejerce un líquido sobre un cuerpo que se sumerge en él. Modifica las características del líquido y del cuerpo sumergido para observar cómo varía su comportamiento.
+### Link:
+[Fuerza de empuje en líquidos](https://github.com/GRUPOANAYA/lab-wf-empuje)
 
 ## Fuerza de Lorentz sobre una espira rectangular
 ![fuerza_de_lorentz](https://cloud.githubusercontent.com/assets/28398025/26488256/06f1f5de-4203-11e7-8d7f-8c4a6d8a55a5.png)
 ### Descripción
 En este experimento puedes observar la fuerza que ejerce el campo magnético de un imán de herradura sobre un conductor de corriente. Modifica el sentido de la corriente y la orientación del imán para ver cómo varía la fuerza.
+### Link:
+[Fuerza de Lorentz](https://grupoanaya.github.io/lab-wf-lorentz/)
 
 ## Fuerzas en equilibrio
 ![fuerzas_en_equilibrio](https://cloud.githubusercontent.com/assets/28398025/26488429/a92eaa40-4203-11e7-8c5a-ef49ef72a5e0.png)
 ### Descripción
 Este experimento utiliza un sistema en equilibrio formado por tres cuerdas unidas entre sí, tres pesas y dos poleas. Modifica los pesos y observa el nuevo sistema en equilibrio y su paralelogramo de fuerzas.
+### Link:
+[Fuerzas en equilibrio](https://grupoanaya.github.io/lab-wf-fuerzas-equilibrio/)
 
 ## Generador de corriente
 
 ### Descripción
 Identifica las partes que componen un generador de corriente elemental. Puedes activar el conmutador y cambiar la velocidad y sentido de giro de la espira para modificar la corriente inducida. 
+### Link:
+[Generador de corriente](https://grupoanaya.github.io/lab-wf-generador-corriente/)
 
 ## Interferencia de dos ondas circulares o esféricas
 
 ### Descripción
 ¿Qué ocurre cuando dos ondas coinciden en un punto? Experimenta con dos ondas circulares que oscilan en la misma fase, modificando la distancia entre las dos fuentes y su longitud de onda.
+### Link:
+[Interferencia de dos ondas circulares o esféricas](https://grupoanaya.github.io/lab-wf-interferencias/)
 
 ## Ley de la desintegración radiactiva
 
 ### Descripción
 La siguiente simulación predice la velocidad de desintegración de una sustancia radiactiva cuyo tiempo de vida media es 20 segundos. El resultado se puede representar en un diagrama.
+### Link:
+[Ley de la desintegración radiactiva](https://github.com/GRUPOANAYA/lab-wf-desintegracion-radioactiva)
 
 ## Motor eléctrico
 
 ### Descripción
 Observa el funcionamiento de un motor elemental de corriente continua, en el que un conductor por el que circula una corriente eléctrica se sitúa dentro de un campo magnético.
+### Link:
+[Motor eléctrico](https://grupoanaya.github.io/lab-wf-motor-electrico/)
 
 ## Movimiento armónico simple: el péndulo
 
 ### Descripción
 En este laboratorio puedes estudiar las diferentes magnitudes físicas del movimiento de un péndulo: elongación, velocidad, aceleración tangencial, fuerza y energía. Puedes modificar la masa y longitud del péndulo, así como la gravedad.
+### Link:
+[Movimiento armónico simple: el péndulo](https://grupoanaya.github.io/lab-wf-pendulo/)
 
 ## Movimiento de proyectiles
 
 ### Descripción
 Diseña el lanzamiento de un proyectil asignando un valor a la altura inicial, velocidad inicial y masa del proyectil. Observa su trayectoria y algunas dimensiones físicas, como la velocidad, aceleración, fuerza o energía.
+### Link:
+[Movimiento de proyectiles](https://grupoanaya.github.io/lab-wf-proyectiles/)
 
 ## Movimiento rectilíneo uniforme
 
 ### Descripción
 Observa un coche que se desplaza con velocidad constante. Puedes colocar puntos de control en su trayectoria y modificar su posición y velocidad iniciales. ¿Qué propiedades físicas se mantienen fijas? 
+### Link:
+[Movimiento rectilíneo uniforme](https://grupoanaya.github.io/lab-wf-mru/)
 
 ## Movimiento rectilíneo uniformemente acelerado
 
 ### Descripción
 Observa un coche que se desplaza con aceleración constante. Puedes colocar puntos de control en su trayectoria y modificar su posición, velocidad y aceleración iniciales. ¿Qué propiedades físicas se mantienen fijas? 
+### Link:
+[Movimiento rectilíneo uniformemente acelerado](https://grupoanaya.github.io/lab-wf-mrua/)
 
 ## Muelle oscilante
 
 ### Descripción
 Observa cómo varían la elongación, velocidad, aceleración, fuerza y energía durante la oscilación de un muelle. Puedes modificar las propiedades físicas del muelle y observar algunas dimensiones físicas, como la elongación, velocidad, aceleración, fuerza o energía.
+### Link:
+[Muelle oscilante](https://grupoanaya.github.io/lab-wf-muelle/)
 
 ## Onda electromagnética
 
 ### Descripción
 Observa la animación, en la que se muestra una onda electromagnética que se desplaza longitudinalmente. Observa los vectores del campo eléctrico y los vectores del campo magnético.
+### Link:
+[Onda electromagnética](https://grupoanaya.github.io/lab-wf-onda-em/)
 
 ## Ondas estacionarias longitudinales
 
 ### Descripción
 Observa el movimiento armónico de las moléculas de aire contenidas en un tubo, en función de si sus extremos están abiertos o cerrados. Modifica la longitud del tubo para ver cómo varían la longitud de onda y la frecuencia del movimiento.
+### Link:
+[Ondas estacionarias longitudinales](https://grupoanaya.github.io/lab-wf-ondas-estacionarias/)
 
 ## Pendiente de una secante / recta tangente
 
 ### Descripción
 ¿Qué es la derivada de una función? La siguiente gráfica representa la función y=x², en la que se tiene un punto fijo y uno variable. Observa las rectas tangentes en ambos puntos, así como el valor de sus pendientes.
+### Link:
+[Pendiente de una secante / recta tangente](https://grupoanaya.github.io/lab-wf-pendiente-secante/)
 
 ## Péndulos acoplados
 
 ### Descripción
 Experimenta con el movimiento de dos péndulos acoplados por un muelle. Observa los gráficos en los que se representa su elongación. Modifica las posiciones iniciales para obtener diferentes tipos de oscilaciones.
+### Link:
+[Péndulos acoplados](https://grupoanaya.github.io/lab-wf-pendulos/)
 
 ## Plano inclinado
 
 ### Descripción
 Observa las fuerzas que intervienen al arrastrar un cuerpo sobre un plano inclinado. Modifica el peso del cuerpo, el ángulo del plano y la fuerza de rozamiento para ver cómo varía la fuerza necesaria para desplazar el objeto.
+### Link:
+[Plano inclinado](https://grupoanaya.github.io/lab-wf-plano-inclinado/)
 
 ## Rectas y circunferencias notables de un triángulo
 
 ### Descripción
 Todos los triángulos tienen rectas y circunferencias importantes. Modifica el triángulo y observa las relaciones que hay entre ellas.
+### Link:
+[Rectas y circunferencias notables de un triángulo](https://grupoanaya.github.io/lab-wf-rectas-circunferencias-triangulo/)
 
 ## Reflexión y refracción de ondas
 
 ### Descripción
 Observa la simulación en la que se explica paso a paso el comportamiento de una onda que se propaga entre dos medios. Puedes modificar el ángulo de incidencia y los índices de refracción de ambos medios.
+### Link:
+[Reflexión y refracción de ondas](https://grupoanaya.github.io/lab-wf-reflexion-refraccion-ondas/)
 
 ## Resolución de una fuerza en sus componentes
 
 ### Descripción
 Observa el proceso de descomposición de una fuerza en dos componentes con direcciones predeterminadas. Puedes cambiar el valor de la fuerza, así como las direcciones de las componentes.
+### Link:
+[Resolución de una fuerza en sus componentes](https://grupoanaya.github.io/lab-wf-componentes-fuerza/)
 
 ## Sistema de poleas
 
 ### Descripción
 Comprueba la fuerza necesaria para elevar un objeto sostenido por un sistema de varias poleas. Puedes modificar el número de poleas del sistema y el peso del objeto.
+### Link:
+[Sistema de poleas](https://grupoanaya.github.io/lab-wf-poleas/)
 
 ## Sólidos platónicos
 
 ### Descripción
 Observa los cinco sólidos platónicos que existen, así como su número de caras, aristas y vértices. Descubre las tres esferas especiales que tienen todos ellos.
+### Link:
+
 
 ## Teorema de Pitágoras
 
 ### Descripción
 Observa la representación gráfica del teorema de Pitágoras sobre triángulos rectángulos. Arrastra el vértice del triángulo para ver las diferentes configuraciones.
+### Link:
+
 
 ## Teorema de Tales
 
 ### Descripción
 Observa la representación gráfica del teorema de Tales, según el cual, si en un triángulo se traza una línea paralela a cualquiera de sus lados, se obtiene un triángulo que es semejante al triángulo dado.
+### Link:
+
 
 ## Volumen de la Esfera (Principio de Cavalieri)
 
 ### Descripción
 Observa la aplicación del principio de Cavalieri para el cálculo del volumen de media esfera. Para ello, ese utiliza un cuerpo con la misma altura e igual área en sus secciones planas realizadas a una misma altura.
+### Link:
