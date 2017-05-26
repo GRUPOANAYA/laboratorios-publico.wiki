@@ -157,7 +157,7 @@ Coloca diferentes objetos sobre el balancín y observa cómo influyen su masa y 
 ### Descripción:
 Prueba con disoluciones de diferentes sustancias y explora cuánta luz absorben y transmiten usando un espectrofotómetro virtual. Observa la relación entre la concentración de la disolución y la intensidad de la luz que es absorbida y transmitida.
 ### Link:
-[Laboratorio de la Lley de Beer](http://grc.anaya.es/labsv/laboratorio_de_la_ley_de_beer/beers-law-lab_es_ES.html)
+[Laboratorio de la ley de Beer](http://grc.anaya.es/labsv/laboratorio_de_la_ley_de_beer/beers-law-lab_es_ES.html)
 
 ## Ley de Faraday
 ![](https://cloud.githubusercontent.com/assets/28398025/25944108/69c3cad8-3642-11e7-9892-71320f2fcfe0.png)
