@@ -132,49 +132,49 @@ Observa un coche que se desplaza con aceleración constante. Puedes colocar punt
 [Movimiento rectilíneo uniformemente acelerado](https://grupoanaya.github.io/lab-wf-mrua/)
 
 ## Muelle oscilante
-
+![muelle_oscilante](https://cloud.githubusercontent.com/assets/28398025/26491746/1f8e9c10-4211-11e7-9870-1da863522a5c.png)
 ### Descripción
 Observa cómo varían la elongación, velocidad, aceleración, fuerza y energía durante la oscilación de un muelle. Puedes modificar las propiedades físicas del muelle y observar algunas dimensiones físicas, como la elongación, velocidad, aceleración, fuerza o energía.
 ### Link:
 [Muelle oscilante](https://grupoanaya.github.io/lab-wf-muelle/)
 
 ## Onda electromagnética
-
+![onda_electromagnetica](https://cloud.githubusercontent.com/assets/28398025/26491826/6fdc5a86-4211-11e7-8a0c-806797221d43.png)
 ### Descripción
 Observa la animación, en la que se muestra una onda electromagnética que se desplaza longitudinalmente. Observa los vectores del campo eléctrico y los vectores del campo magnético.
 ### Link:
 [Onda electromagnética](https://grupoanaya.github.io/lab-wf-onda-em/)
 
 ## Ondas estacionarias longitudinales
-
+![ondas_estacionarias_longitudinales](https://cloud.githubusercontent.com/assets/28398025/26491992/44f8418a-4212-11e7-9995-0e7f4319aa01.png)
 ### Descripción
 Observa el movimiento armónico de las moléculas de aire contenidas en un tubo, en función de si sus extremos están abiertos o cerrados. Modifica la longitud del tubo para ver cómo varían la longitud de onda y la frecuencia del movimiento.
 ### Link:
 [Ondas estacionarias longitudinales](https://grupoanaya.github.io/lab-wf-ondas-estacionarias/)
 
 ## Pendiente de una secante / recta tangente
-
+![pendiente_secante_tangente](https://cloud.githubusercontent.com/assets/28398025/26492097/cc905dee-4212-11e7-8409-4faeb8663001.png)
 ### Descripción
 ¿Qué es la derivada de una función? La siguiente gráfica representa la función y=x², en la que se tiene un punto fijo y uno variable. Observa las rectas tangentes en ambos puntos, así como el valor de sus pendientes.
 ### Link:
 [Pendiente de una secante / recta tangente](https://grupoanaya.github.io/lab-wf-pendiente-secante/)
 
 ## Péndulos acoplados
-
+![pendulos_acoplados](https://cloud.githubusercontent.com/assets/28398025/26492227/6a520578-4213-11e7-8fbd-5c1eb8a0b9f5.png)
 ### Descripción
 Experimenta con el movimiento de dos péndulos acoplados por un muelle. Observa los gráficos en los que se representa su elongación. Modifica las posiciones iniciales para obtener diferentes tipos de oscilaciones.
 ### Link:
 [Péndulos acoplados](https://grupoanaya.github.io/lab-wf-pendulos/)
 
 ## Plano inclinado
-
+![plano_inclinado](https://cloud.githubusercontent.com/assets/28398025/26492552/0553187c-4215-11e7-982f-a4452cc93abb.png)
 ### Descripción
 Observa las fuerzas que intervienen al arrastrar un cuerpo sobre un plano inclinado. Modifica el peso del cuerpo, el ángulo del plano y la fuerza de rozamiento para ver cómo varía la fuerza necesaria para desplazar el objeto.
 ### Link:
 [Plano inclinado](https://grupoanaya.github.io/lab-wf-plano-inclinado/)
 
 ## Rectas y circunferencias notables de un triángulo
-
+![rectas_y_circunferencias_notables](https://cloud.githubusercontent.com/assets/28398025/26492865/b761591a-4216-11e7-8738-919dc5e4d0bf.png)
 ### Descripción
 Todos los triángulos tienen rectas y circunferencias importantes. Modifica el triángulo y observa las relaciones que hay entre ellas.
 ### Link:
