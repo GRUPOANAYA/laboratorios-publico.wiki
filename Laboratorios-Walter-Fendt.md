@@ -188,7 +188,7 @@ Observa la simulación en la que se explica paso a paso el comportamiento de una
 [Reflexión y refracción de ondas](https://grupoanaya.github.io/lab-wf-reflexion-refraccion-ondas/)
 
 ## Resolución de una fuerza en sus componentes
-
+![resolucion_de_una_fuerza_en_sus_componbentes](https://cloud.githubusercontent.com/assets/28398025/26493279/d5f74cc0-4218-11e7-9832-201595e0f022.png)
 ### Descripción
 Observa el proceso de descomposición de una fuerza en dos componentes con direcciones predeterminadas. Puedes cambiar el valor de la fuerza, así como las direcciones de las componentes.
 ### Link:
