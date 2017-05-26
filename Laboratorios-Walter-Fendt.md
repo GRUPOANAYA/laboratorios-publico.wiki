@@ -24,12 +24,12 @@ El segundo teorema de Tales está enfocado a los triángulos rectángulos , las 
 Asigna valor a las tres componentes de un vector y observa el resultado en un entorno 3D. Modifica el punto de vista para obtener las diferentes proyecciones del vector.
 
 ## Composición de fuerzas (Suma de vectores)
-
+![composicion_de_fuerzas](https://cloud.githubusercontent.com/assets/28398025/26487502/1275d8b0-4200-11e7-90f5-53ef09108c18.png)
 ### Descripción
 Un vector puede ser el resultado de la suma de varios vectores. Observa cómo se suman varios vectores y se obtiene la resultante.
 
 ## Derivadas primera y segunda de una función
-
+![derivadas_primera_y_segunda](https://cloud.githubusercontent.com/assets/28398025/26487878/8bd055ae-4201-11e7-9c31-e75d850f1380.png)
 ### Descripción
 ¿Qué valor tienen las derivadas primera y segunda? Escribe una función y observa la representación de la función y de sus derivadas.
 
@@ -39,17 +39,17 @@ Un vector puede ser el resultado de la suma de varios vectores. Observa cómo se
 ¿Por qué parece que la sirena de una ambulancia emite un sonido diferente cuando se acerca a nosotros y cuando se aleja? Observa esta simulación para comprender el efecto Doppler.
 
 ## Fuerza de empuje en líquidos
-
+![fuezda_de_empuje_en_liquidos](https://cloud.githubusercontent.com/assets/28398025/26488113/70334698-4202-11e7-9ecf-fc671ed8dda1.png)
 ### Descripción
 Experimenta con la fuerza que ejerce un líquido sobre un cuerpo que se sumerge en él. Modifica las características del líquido y del cuerpo sumergido para observar cómo varía su comportamiento.
 
 ## Fuerza de Lorentz sobre una espira rectangular
-
+![fuerza_de_lorentz](https://cloud.githubusercontent.com/assets/28398025/26488256/06f1f5de-4203-11e7-8d7f-8c4a6d8a55a5.png)
 ### Descripción
 En este experimento puedes observar la fuerza que ejerce el campo magnético de un imán de herradura sobre un conductor de corriente. Modifica el sentido de la corriente y la orientación del imán para ver cómo varía la fuerza.
 
 ## Fuerzas en equilibrio
-
+![fuerzas_en_equilibrio](https://cloud.githubusercontent.com/assets/28398025/26488429/a92eaa40-4203-11e7-8c5a-ef49ef72a5e0.png)
 ### Descripción
 Este experimento utiliza un sistema en equilibrio formado por tres cuerdas unidas entre sí, tres pesas y dos poleas. Modifica los pesos y observa el nuevo sistema en equilibrio y su paralelogramo de fuerzas.
 
