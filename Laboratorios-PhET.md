@@ -241,7 +241,7 @@ Experimenta con la reflexión y la refracción de la luz entre dos medios con di
 ### Descripción:
 Explora el mundo de las rectas. Investiga las relaciones entre las ecuaciones lineales, la pendiente, y la representación gráfica de las rectas. ¡Pon a prueba tus conocimientos con el juego de las rectas!
 ### Link:
-[Representando rectas](http://grc.anaya.es/labsv/representando_rectas/graphing-lines_es_EShtml)
+[Representando rectas](http://grc.anaya.es/labsv/representando_rectas/graphing-lines_es_ES.html)
 
 ## Resistencia en un alambre
 ![](https://cloud.githubusercontent.com/assets/28398025/25947749/03815e7a-3651-11e7-975d-0ad6333572b9.png)
