@@ -150,7 +150,7 @@ Aprende cómo la fuerza de rozamiento provoca que un material se caliente y se f
 ### Descripción:
 Coloca diferentes objetos sobre el balancín y observa cómo influyen su masa y posición. Pon a prueba lo que has aprendido con el juego de la ley de la palanca.
 ### Link:
-[La palanca](http://grc.anaya.es/labsv/la_palanca/__La palanca_ 1.1.9_.html)
+[La palanca](http://grc.anaya.es/labsv/la_palanca/balancing-act_es_ES.html)
 
 ## Laboratorio de la ley de Beer
 ![](https://cloud.githubusercontent.com/assets/28398025/25943810/700e10d4-3641-11e7-9a1f-b6816b797145.png)
@@ -164,7 +164,7 @@ Prueba con disoluciones de diferentes sustancias y explora cuánta luz absorben 
 ### Descripción:
 Trata de verificar el enunciado de la ley de Faraday, haciendo que el movimiento del imán a través de la espira produzca corriente eléctrica. Observa cómo afecta la velocidad con que se mueve del imán.
 ### Link:
-[Ley de Faraday](http://grc.anaya.es/labsv/ley_de_faraday/__Ley de Faraday_ 1.1.9_.html)
+[Ley de Faraday](http://grc.anaya.es/labsv/ley_de_faraday/faradays-law_es_ES.html)
 
 ## Ley de Hooke
 ![](https://cloud.githubusercontent.com/assets/28398025/25944666/702d54c8-3644-11e7-92f4-8d84a47cd0a3.png)
@@ -227,21 +227,21 @@ Estudia la proporción entre el precio y la cantidad mientras compras fruta, ver
 ### Descripción:
 Crea tu propio bocadillo y observa lo que ocurre cuando utilizas diferentes cantidades de ingredientes. Haz los mismo con reacciones químicas, obteniendo productos y excedentes con diferentes cantidades de reactivos.
 ### Link:
-[Reactivos, productos y excedentes](http://grc.anaya.es/labsv/reactivos_productos_y_excedentes/__Reactivos, productos y excedentes_ 1.1.9_.html)
+[Reactivos, productos y excedentes](http://grc.anaya.es/labsv/reactivos_productos_y_excedentes/reactants-products-and-leftovers_es_ES.html)
 
 ## Reflexión y refracción de la luz
 ![](https://cloud.githubusercontent.com/assets/28398025/25947052/259de85a-364e-11e7-80ca-46fb3582c65e.png)
 ### Descripción:
 Experimenta con la reflexión y la refracción de la luz entre dos medios con distintos índices de refracción. Observa cómo cambian los ángulos al cambiar los materiales. Juega con prismas de diferentes formas e intenta descomponer el haz de luz en los colores del arco iris.
 ### Link:
-[Reflexión y refracción de la luz](http://grc.anaya.es/labsv/reflexion_y_refraccion_de_la_luz/__Reflexión y refracción de la luz_ 1.1.6_.html)
+[Reflexión y refracción de la luz](http://grc.anaya.es/labsv/reflexion_y_refraccion_de_la_luz/bending-light_es_ES.html)
 
 ## Representando rectas
 ![](https://cloud.githubusercontent.com/assets/28398025/25947582/5e9c5aae-3650-11e7-9e0e-415dc541c28b.png)
 ### Descripción:
 Explora el mundo de las rectas. Investiga las relaciones entre las ecuaciones lineales, la pendiente, y la representación gráfica de las rectas. ¡Pon a prueba tus conocimientos con el juego de las rectas!
 ### Link:
-[Representando rectas](http://grc.anaya.es/labsv/representando_rectas/__Representando rectas_ 1.1.10_.html)
+[Representando rectas](http://grc.anaya.es/labsv/representando_rectas/graphing-lines_es_EShtml)
 
 ## Resistencia en un alambre
 ![](https://cloud.githubusercontent.com/assets/28398025/25947749/03815e7a-3651-11e7-975d-0ad6333572b9.png)
@@ -255,7 +255,7 @@ Experimenta con la resistencia en un alambre. Cambia su resistividad, longitud y
 ### Descripción:
 Observa las gráficas de seno, coseno y tangente de un ángulo. Modifica el ángulo en la circunferencia para comprender mejor el significado de las gráficas. Puedes utilizar grados o radianes para medir los ángulos.
 ### Link:
-[Tour trigonométrico](http://grc.anaya.es/labsv/tour_trigonometrico/__Tour trigonométrico_ 1.0.8_.html)
+[Tour trigonométrico](http://grc.anaya.es/labsv/tour_trigonometrico/trig-tour_es.html)
 
 ## Visión del color
 ![](https://cloud.githubusercontent.com/assets/28398025/25948412/9a082d72-3653-11e7-8cc2-c9557839dd1b.png)
