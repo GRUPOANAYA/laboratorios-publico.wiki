@@ -90,14 +90,14 @@ Identifica las partes que componen un generador de corriente elemental. Puedes a
 [Interferencia de dos ondas circulares o esféricas](https://grupoanaya.github.io/lab-wf-interferencias/)
 
 ## Ley de la desintegración radiactiva
-
+![ley_desintegracion_radiactiva](https://cloud.githubusercontent.com/assets/28398025/26491091/620c98a6-420e-11e7-95dd-28ef15c155e9.png)
 ### Descripción
 La siguiente simulación predice la velocidad de desintegración de una sustancia radiactiva cuyo tiempo de vida media es 20 segundos. El resultado se puede representar en un diagrama.
 ### Link:
 [Ley de la desintegración radiactiva](https://github.com/GRUPOANAYA/lab-wf-desintegracion-radioactiva)
 
 ## Motor eléctrico
-
+![motor_corriente_continua](https://cloud.githubusercontent.com/assets/28398025/26491177/cc0838c8-420e-11e7-81b6-56c67ef1d823.png)
 ### Descripción
 Observa el funcionamiento de un motor elemental de corriente continua, en el que un conductor por el que circula una corriente eléctrica se sitúa dentro de un campo magnético.
 ### Link:
