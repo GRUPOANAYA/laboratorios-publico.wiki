@@ -111,7 +111,7 @@ En este laboratorio puedes estudiar las diferentes magnitudes físicas del movim
 [Movimiento armónico simple: el péndulo](https://grupoanaya.github.io/lab-wf-pendulo/)
 
 ## Movimiento de proyectiles
-![movimiento_proyectiles](https://cloud.githubusercontent.com/assets/28398025/26577528/eb2ef1bc-452c-11e7-9807-9c5e5fd540f0.png)
+![movimiento_proyectiles](https://cloud.githubusercontent.com/assets/28398025/26579333/9cd53272-4533-11e7-9a1a-439ea0d21f68.png)
 ### Descripción
 Diseña el lanzamiento de un proyectil asignando un valor a la altura inicial, velocidad inicial y masa del proyectil. Observa su trayectoria y algunas dimensiones físicas, como la velocidad, aceleración, fuerza o energía.
 ### Link:
@@ -206,24 +206,25 @@ Comprueba la fuerza necesaria para elevar un objeto sostenido por un sistema de 
 ### Descripción
 Observa los cinco sólidos platónicos que existen, así como su número de caras, aristas y vértices. Descubre las tres esferas especiales que tienen todos ellos.
 ### Link:
-
+[Sólidos platónicos](https://grupoanaya.github.io/lab-wf-solidos-platonicos/)
 
 ## Teorema de Pitágoras
 ![teorema_pitagoras](https://cloud.githubusercontent.com/assets/28398025/26579129/cf2e796e-4532-11e7-806d-1ce928751e95.png)
 ### Descripción
 Observa la representación gráfica del teorema de Pitágoras sobre triángulos rectángulos. Arrastra el vértice del triángulo para ver las diferentes configuraciones.
 ### Link:
-
+[Teorema de Pitágoras](https://grupoanaya.github.io/lab-wf-pitagoras/)
 
 ## Teorema de Tales
 ![teorema_tales](https://cloud.githubusercontent.com/assets/28398025/26579139/d6d78390-4532-11e7-80da-91f09831824e.png)
 ### Descripción
 Observa la representación gráfica del teorema de Tales, según el cual, si en un triángulo se traza una línea paralela a cualquiera de sus lados, se obtiene un triángulo que es semejante al triángulo dado.
 ### Link:
-
+[Teorema de Tales](https://grupoanaya.github.io/lab-wf-tales/)
 
 ## Volumen de la Esfera (Principio de Cavalieri)
 ![volumen_esfera](https://cloud.githubusercontent.com/assets/28398025/26579223/2d33f78c-4533-11e7-8365-965b75114189.png)
 ### Descripción
 Observa la aplicación del principio de Cavalieri para el cálculo del volumen de media esfera. Para ello, ese utiliza un cuerpo con la misma altura e igual área en sus secciones planas realizadas a una misma altura.
 ### Link:
+[Volumen de la Esfera](https://grupoanaya.github.io/lab-wf-volumen-esfera/)
