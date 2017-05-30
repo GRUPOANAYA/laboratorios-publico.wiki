@@ -181,7 +181,7 @@ Todos los triángulos tienen rectas y circunferencias importantes. Modifica el t
 [Rectas y circunferencias notables de un triángulo](https://grupoanaya.github.io/lab-wf-rectas-circunferencias-triangulo/)
 
 ## Reflexión y refracción de ondas
-
+![reflexion_y_refraccion_de_ondas](https://cloud.githubusercontent.com/assets/28398025/26578456/3dc6bace-4530-11e7-8b15-23eeb48dde05.png)
 ### Descripción
 Observa la simulación en la que se explica paso a paso el comportamiento de una onda que se propaga entre dos medios. Puedes modificar el ángulo de incidencia y los índices de refracción de ambos medios.
 ### Link:
