@@ -76,7 +76,7 @@ Este experimento utiliza un sistema en equilibrio formado por tres cuerdas unida
 [Fuerzas en equilibrio](https://grupoanaya.github.io/lab-wf-fuerzas-equilibrio/)
 
 ## Generador de corriente
-
+![generador_de_corriente](https://cloud.githubusercontent.com/assets/28398025/26576975/0acc5ade-452b-11e7-96c2-47b2b6b96168.png)
 ### Descripción
 Identifica las partes que componen un generador de corriente elemental. Puedes activar el conmutador y cambiar la velocidad y sentido de giro de la espira para modificar la corriente inducida. 
 ### Link:
@@ -104,28 +104,28 @@ Observa el funcionamiento de un motor elemental de corriente continua, en el que
 [Motor eléctrico](https://grupoanaya.github.io/lab-wf-motor-electrico/)
 
 ## Movimiento armónico simple: el péndulo
-
+![movimiento_armonico_simple_pendulo](https://cloud.githubusercontent.com/assets/28398025/26577340/5fc407de-452c-11e7-81b1-6265b8d7e7c8.png)
 ### Descripción
 En este laboratorio puedes estudiar las diferentes magnitudes físicas del movimiento de un péndulo: elongación, velocidad, aceleración tangencial, fuerza y energía. Puedes modificar la masa y longitud del péndulo, así como la gravedad.
 ### Link:
 [Movimiento armónico simple: el péndulo](https://grupoanaya.github.io/lab-wf-pendulo/)
 
 ## Movimiento de proyectiles
-
+![movimiento_proyectiles](https://cloud.githubusercontent.com/assets/28398025/26577528/eb2ef1bc-452c-11e7-9807-9c5e5fd540f0.png)
 ### Descripción
 Diseña el lanzamiento de un proyectil asignando un valor a la altura inicial, velocidad inicial y masa del proyectil. Observa su trayectoria y algunas dimensiones físicas, como la velocidad, aceleración, fuerza o energía.
 ### Link:
 [Movimiento de proyectiles](https://grupoanaya.github.io/lab-wf-proyectiles/)
 
 ## Movimiento rectilíneo uniforme
-
+![movimiento_rectilineo_uniforme](https://cloud.githubusercontent.com/assets/28398025/26577750/b64700ba-452d-11e7-815d-a17c7bbf594a.png)
 ### Descripción
 Observa un coche que se desplaza con velocidad constante. Puedes colocar puntos de control en su trayectoria y modificar su posición y velocidad iniciales. ¿Qué propiedades físicas se mantienen fijas? 
 ### Link:
 [Movimiento rectilíneo uniforme](https://grupoanaya.github.io/lab-wf-mru/)
 
 ## Movimiento rectilíneo uniformemente acelerado
-
+![movimiento_rectilineo_uniformemente_acelerado](https://cloud.githubusercontent.com/assets/28398025/26577948/67313bca-452e-11e7-9972-bd299c71cefe.png)
 ### Descripción
 Observa un coche que se desplaza con aceleración constante. Puedes colocar puntos de control en su trayectoria y modificar su posición, velocidad y aceleración iniciales. ¿Qué propiedades físicas se mantienen fijas? 
 ### Link:
