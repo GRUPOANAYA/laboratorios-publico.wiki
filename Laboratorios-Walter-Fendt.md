@@ -27,7 +27,7 @@ El segundo teorema de Tales está enfocado a los triángulos rectángulos , las 
 [Circunferencia de Tales](https://grupoanaya.github.io/lab-wf-circunferencia-tales/)
 
 ## Componentes de un vector
-
+![componentes_de_un_vector](https://cloud.githubusercontent.com/assets/28398025/26576217/55fdf8bc-4528-11e7-8973-4e68ad0daed8.png)
 ### Descripción
 Asigna valor a las tres componentes de un vector y observa el resultado en un entorno 3D. Modifica el punto de vista para obtener las diferentes proyecciones del vector.
 ### Link:
