@@ -13,14 +13,14 @@ Observa el funcionamiento de un circuito electromagnético oscilatorio formado p
 [Circuito electromagnético oscilatorio](https://grupoanaya.github.io/lab-wf-circuito-electromagnetico-oscilatorio/)
 
 ## Circuitos AC sencillos
-
+![circuitos_ac_sencillos](https://cloud.githubusercontent.com/assets/28398025/26575566/14e1367a-4526-11e7-8ec4-fc28d7719263.png)
 ### Descripción
 Recrea circuitos sencillos con una fuente de tensión alterna y una resistencia, un condensador, o una bobina. Observa los datos obtenidos por el voltímetro y el amperímetro, así como la gráfica, para comprender el funcionamiento de cada elemento del circuito.
 ### Link:
 [Circuitos AC sencillos](https://grupoanaya.github.io/lab-wf-circuitos-ac/)
 
 ## Circunferencia de Tales
-
+![circunferencia_tales](https://cloud.githubusercontent.com/assets/28398025/26575702/95eff9fe-4526-11e7-80f9-7f6ba0e0da5a.png)
 ### Descripción
 El segundo teorema de Tales está enfocado a los triángulos rectángulos , las circunferencias y los ángulos inscritos. Comprueba que se cumple arrastrando el vértice del ángulo.
 ### Link:
