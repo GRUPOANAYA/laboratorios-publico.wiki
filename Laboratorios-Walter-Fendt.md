@@ -118,7 +118,7 @@ Diseña el lanzamiento de un proyectil asignando un valor a la altura inicial, v
 [Movimiento de proyectiles](https://grupoanaya.github.io/lab-wf-proyectiles/)
 
 ## Movimiento rectilíneo uniforme
-![movimiento_rectilineo_uniforme](https://cloud.githubusercontent.com/assets/28398025/26577750/b64700ba-452d-11e7-815d-a17c7bbf594a.png)
+![movimiento_rectilineo_uniforme](https://cloud.githubusercontent.com/assets/28398025/26578066/cd032c06-452e-11e7-9464-a083acb3cd53.png)
 ### Descripción
 Observa un coche que se desplaza con velocidad constante. Puedes colocar puntos de control en su trayectoria y modificar su posición y velocidad iniciales. ¿Qué propiedades físicas se mantienen fijas? 
 ### Link:
