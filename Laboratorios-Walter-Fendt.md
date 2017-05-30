@@ -26,7 +26,7 @@ El segundo teorema de Tales está enfocado a los triángulos rectángulos , las 
 ### Link:
 [Circunferencia de Tales](https://grupoanaya.github.io/lab-wf-circunferencia-tales/)
 
-## Componentes de un vector
+## Componentes de un vector 3D
 ![componentes_de_un_vector](https://cloud.githubusercontent.com/assets/28398025/26576217/55fdf8bc-4528-11e7-8973-4e68ad0daed8.png)
 ### Descripción
 Asigna valor a las tres componentes de un vector y observa el resultado en un entorno 3D. Modifica el punto de vista para obtener las diferentes proyecciones del vector.
@@ -48,7 +48,7 @@ Un vector puede ser el resultado de la suma de varios vectores. Observa cómo se
 [Derivadas primera y segunda de una función](https://grupoanaya.github.io/lab-wf-derivadas/)
 
 ## Ejemplo del efecto Doppler
-
+![efecto_doppler](https://cloud.githubusercontent.com/assets/28398025/26576574/9f5b23a8-4529-11e7-95f7-6c00a9923d58.png)
 ### Descripción
 ¿Por qué parece que la sirena de una ambulancia emite un sonido diferente cuando se acerca a nosotros y cuando se aleja? Observa esta simulación para comprender el efecto Doppler.
 ### Link:
