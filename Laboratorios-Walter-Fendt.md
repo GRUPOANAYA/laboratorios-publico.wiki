@@ -222,9 +222,9 @@ Observa la representación gráfica del teorema de Tales, según el cual, si en 
 ### Link:
 [Teorema de Tales](https://grupoanaya.github.io/lab-wf-tales/)
 
-## Volumen de la Esfera (Principio de Cavalieri)
+## Volumen de la esfera (Principio de Cavalieri)
 ![volumen_esfera](https://cloud.githubusercontent.com/assets/28398025/26579223/2d33f78c-4533-11e7-8365-965b75114189.png)
 ### Descripción
 Observa la aplicación del principio de Cavalieri para el cálculo del volumen de media esfera. Para ello, ese utiliza un cuerpo con la misma altura e igual área en sus secciones planas realizadas a una misma altura.
 ### Link:
-[Volumen de la Esfera](https://grupoanaya.github.io/lab-wf-volumen-esfera/)
+[Volumen de la esfera](https://grupoanaya.github.io/lab-wf-volumen-esfera/)
