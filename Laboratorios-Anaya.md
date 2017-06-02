@@ -15,7 +15,7 @@
 ## Movimiento armónico simple como proyección del movimiento circular uniforme
 ![]()
 ### Descripción:
-Observa los vectores de posición, velocidad y aceleración de un movimiento circular uniforme. Descubre su relación con un movimiento armónico.
+Observa los vectores de posición, velocidad y aceleración de un movimiento circular uniforme. Descubre su relación con un movimiento armónico simple.
 ### Link:
 [MAS como proyección del MCU - Gay Lussac](http://grc.anaya.es/labsv/movimiento_circular_uniforme/)
 
