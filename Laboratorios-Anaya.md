@@ -13,7 +13,7 @@
 [Ley de Charles - Gay Lussac](http://grc.anaya.es/labsv/ley_de_charles-gay_lussac/)
 
 ## Movimiento armónico simple como proyección del movimiento circular uniforme
-![]()
+![movimiento_circular_uniforme](https://cloud.githubusercontent.com/assets/28398025/26725429/cf5b3300-479e-11e7-96c2-7dcd998c832d.png)
 ### Descripción:
 Observa los vectores de posición, velocidad y aceleración de un movimiento circular uniforme. Descubre su relación con un movimiento armónico simple.
 ### Link:
