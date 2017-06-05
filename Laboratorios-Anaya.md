@@ -17,6 +17,6 @@
 ### Descripción:
 Observa los vectores de posición, velocidad y aceleración de un movimiento circular uniforme. Descubre su relación con un movimiento armónico simple.
 ### Link:
-[MAS como proyección del MCU](http://grc.anaya.es/labsv/movimiento_circular_uniforme/)
+[MAS como proyección del MCU](http://grc.anaya.es/labsv/movimiento-circular-uniforme/)
 
 ## Simulador de circuitos
